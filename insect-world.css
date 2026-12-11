@@ -1,0 +1,503 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101810;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #101810;
+}
+
+.navbar h2 {
+    color: white;
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+.navbar a {
+    color: #c5e878;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* WORLD HERO */
+.world-hero {
+    min-height: 430px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(8, 18, 10, 0.85),
+            rgba(8, 18, 10, 0.2)
+        ),
+        url("./assets/insect.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #b5e878;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.world-hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:last-child {
+    color: #e0e8dc;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 65px 8%;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+section > p {
+    color: #c4cec1;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+/* HABITAT LIST */
+.habitat-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.habitat-list span {
+    background: #263b27;
+    border: 1px solid #526d3e;
+    color: #d8f2b4;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.environment h3 {
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+/* ANIMAL GRID */
+.animal-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.animal-card {
+    background: #1b291d;
+    border: 1px solid #344b35;
+    border-radius: 14px;
+    padding: 25px;
+    min-height: 130px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.animal-card:hover {
+    transform: translateY(-7px);
+    border-color: #b5e878;
+    box-shadow: 0 10px 25px rgba(150, 220, 90, 0.15);
+}
+
+.animal-card h3 {
+    color: #c5ed91;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.animal-card p {
+    color: #c4cec1;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .animal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .world-hero h1 {
+        font-size: 36px;
+    }
+
+    .world-hero {
+        min-height: 350px;
+        padding: 55px 7%;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+
+    .animal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar h2 {
+        font-size: 15px;
+    }
+}
+
+/* INTRODUCTION SECTION */
+
+.introduction {
+    background: #131e15;
+}
+
+.introduction h2 {
+    color: #c5ed91;
+    margin-bottom: 30px;
+}
+
+.introduction-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.intro-box {
+    background: #1b291d;
+    border: 1px solid #3b553b;
+    border-radius: 15px;
+    padding: 28px;
+    transition: 0.3s ease;
+}
+
+.intro-box:hover {
+    border-color: #b5e878;
+    transform: translateY(-5px);
+}
+
+.intro-box h3 {
+    color: #c5ed91;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.intro-box p {
+    color: #d0d9ce;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* MOBILE INTRODUCTION */
+
+@media (max-width: 700px) {
+    .introduction-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* DISCOVER INSECTS - ENHANCED DESIGN */
+
+.discover-animals {
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(91, 140, 55, 0.12),
+            transparent 40%
+        ),
+        #111b13;
+    padding-top: 80px;
+    padding-bottom: 90px;
+}
+
+.discover-animals h2 {
+    color: #d5f5a5;
+    font-size: 34px;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
+
+.discover-animals > p {
+    color: #aebfac;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.discover-animals .animal-grid {
+    margin-top: 38px;
+    gap: 24px;
+}
+
+.discover-animals .animal-card {
+    position: relative;
+    min-height: 185px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    background: linear-gradient(
+        145deg,
+        #263b29,
+        #19291d
+    );
+
+    border: 1px solid #405c3e;
+    border-radius: 16px;
+
+    transition: all 0.35s ease;
+}
+
+.discover-animals .animal-card::before {
+    position: absolute;
+    top: 23px;
+    left: 25px;
+
+    color: #a8d878;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.discover-animals .animal-card:nth-child(1)::before {
+    content: "DISCOVERY 01";
+}
+
+.discover-animals .animal-card:nth-child(2)::before {
+    content: "DISCOVERY 02";
+}
+
+.discover-animals .animal-card:nth-child(3)::before {
+    content: "DISCOVERY 03";
+}
+
+.discover-animals .animal-card:nth-child(4)::before {
+    content: "DISCOVERY 04";
+}
+.discover-animals .animal-card:nth-child(5)::before {
+    content: "DISCOVERY 05";
+}
+.discover-animals .animal-card:nth-child(6)::before {
+    content: "DISCOVERY 06";
+}
+
+.discover-animals .animal-card:nth-child(7)::before {
+    content: "DISCOVERY 07";
+}
+
+.discover-animals .animal-card:nth-child(8)::before {
+    content: "DISCOVERY 08";
+}
+.discover-animals .animal-card:nth-child(9)::before {
+    content: "DISCOVERY 09";
+}
+.discover-animals .animal-card:nth-child(10)::before {
+    content: "DISCOVERY 10";
+}
+.discover-animals .animal-card:nth-child(11)::before {
+    content: "DISCOVERY 11";
+}
+.discover-animals .animal-card:nth-child(12)::before {
+    content: "DISCOVERY 12";
+}
+.discover-animals .animal-card:nth-child(13)::before {
+    content: "DISCOVERY 13";
+}
+.discover-animals .animal-card:nth-child(14)::before {
+    content: "DISCOVERY 14";
+}
+.discover-animals .animal-card:nth-child(15)::before {
+    content: "DISCOVERY 15";
+}
+.discover-animals .animal-card:nth-child(16)::before {
+    content: "DISCOVERY 16";
+}
+.discover-animals .animal-card:nth-child(17)::before {
+    content: "DISCOVERY 17";
+}
+.discover-animals .animal-card:nth-child(18)::before {
+    content: "DISCOVERY 18";
+}
+.discover-animals .animal-card:nth-child(19)::before {
+    content: "DISCOVERY 19";
+}
+.discover-animals .animal-card:nth-child(20)::before {
+    content: "DISCOVERY 20";
+}
+.discover-animals .animal-card:nth-child(21)::before {
+    content: "DISCOVERY 21";
+}
+.discover-animals .animal-card:nth-child(22)::before {
+    content: "DISCOVERY 22";
+}
+.discover-animals .animal-card:nth-child(23)::before {
+    content: "DISCOVERY 23";
+}
+.discover-animals .animal-card:nth-child(24)::before {
+    content: "DISCOVERY 24";
+}
+
+
+.discover-animals .animal-card:hover {
+    transform: translateY(-9px);
+    border-color: #b5e878;
+    background: linear-gradient(
+        145deg,
+        #304a32,
+        #1d3321
+    );
+
+    box-shadow: 0 12px 30px rgba(120, 190, 80, 0.16);
+}
+
+.discover-animals .animal-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.discover-animals .animal-card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* INSECT CARD IMAGE DESIGN */
+
+.discover-animals .animal-card {
+    padding: 0;
+    min-height: 360px;
+    justify-content: flex-start;
+    overflow: hidden;
+}
+
+.discover-animals .animal-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px 15px 0 0;
+}
+
+.discover-animals .animal-info {
+    padding: 24px;
+}
+
+.discover-animals .animal-card::before {
+    top: 15px;
+    left: 15px;
+    background: rgba(10, 25, 12, 0.8);
+    padding: 7px 10px;
+    border-radius: 6px;
+    z-index: 1;
+}
+.animal-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* LADYBUG PROFILE CARDS */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.info-card {
+    background: rgba(15, 35, 18, 0.55);
+    padding: 23px;
+    border: 1px solid rgba(181, 232, 120, 0.3);
+    border-radius: 14px;
+    transition: transform 0.25s, background 0.25s;
+}
+
+.info-card:hover {
+    transform: translateY(-4px);
+    background: rgba(25, 55, 28, 0.85);
+}
+
+.info-card h3 {
+    color: #b5e878;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: #edf4e8;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* AUDIO CONTROLS */
+.audio-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.audio-controls select,
+.audio-controls button {
+    padding: 10px 14px;
+    border: 1px solid #789c51;
+    border-radius: 8px;
+    background: #29462d;
+    color: #efffdc;
+    cursor: pointer;
+}
+
+.audio-controls button:hover {
+    background: #456b3b;
+}
+
+/* RESPONSIVE PROFILE CARDS */
+@media (max-width: 900px) {
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .audio-controls {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

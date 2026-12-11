@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grasshopper | Wildlife Explorer</title>
+    <link rel="stylesheet" href="grasshopper.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="insect-world.html">← Back to Insect World</a>
+    </nav>
+
+    <header class="animal-hero">
+        <img src="assets/grasshopper.jpg" alt="Grasshopper">
+        <div class="hero-content">
+            <h1>GRASSHOPPER</h1>
+            <p class="scientific-name"><i>Locusta migratoria</i></p>
+            <p>A remarkable insect known for its powerful hind legs, long antennae and impressive jumping ability.</p>
+
+            <div class="voice-controls">
+                <select id="language">
+                    <option value="en">English</option>
+                    <option value="bn">বাংলা</option>
+                </select>
+                <button onclick="speakGrasshopper()">Listen</button>
+                <button onclick="pauseGrasshopper()">Pause</button>
+                <button onclick="stopGrasshopper()">Stop</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="animal-details-panel">
+        <h2>GRASSHOPPER PROFILE</h2>
+
+        <section>
+            <h3>Quick Facts</h3>
+            <div class="info-grid">
+                <article class="info-card"><h4>Scientific Name</h4><p><i>Locusta migratoria</i></p></article>
+                <article class="info-card"><h4>Family</h4><p>Acrididae</p></article>
+                <article class="info-card"><h4>Animal Group</h4><p>Insect</p></article>
+                <article class="info-card"><h4>Diet</h4><p>Mainly grasses and other plants</p></article>
+                <article class="info-card"><h4>Life Cycle</h4><p>Egg → Nymph → Adult</p></article>
+                <article class="info-card"><h4>Special Feature</h4><p>Powerful jumping legs</p></article>
+            </div>
+        </section>
+
+        <section>
+            <h3>Scientific Classification</h3>
+            <div class="info-grid">
+                <article class="info-card"><h4>Kingdom</h4><p>Animalia</p></article>
+                <article class="info-card"><h4>Phylum</h4><p>Arthropoda</p></article>
+                <article class="info-card"><h4>Class</h4><p>Insecta</p></article>
+                <article class="info-card"><h4>Order</h4><p>Orthoptera</p></article>
+                <article class="info-card"><h4>Family</h4><p>Acrididae</p></article>
+                <article class="info-card"><h4>Genus</h4><p>Locusta</p></article>
+            </div>
+        </section>
+
+        <section>
+            <h3>Physical Characteristics</h3>
+            <p>Grasshoppers have long bodies, six legs, two antennae and usually two pairs of wings. Their large hind legs are specially adapted for jumping. Their colours can range from green and brown to other shades that help them blend into their surroundings.</p>
+        </section>
+
+        <section>
+            <h3>Habitat and Distribution</h3>
+            <p>Grasshoppers live in grasslands, fields, meadows and agricultural areas. The migratory locust, <i>Locusta migratoria</i>, is found across parts of Africa, Asia, Australia and other regions. It prefers open places with plenty of vegetation.</p>
+        </section>
+
+        <section>
+            <h3>Diet and Feeding Habits</h3>
+            <p>Grasshoppers are mainly herbivores. They use strong mouthparts to chew grasses, leaves and other plant materials. Some species can consume large amounts of vegetation, especially when many gather together.</p>
+        </section>
+
+        <section>
+            <h3>Life Cycle</h3>
+            <p>Grasshoppers undergo incomplete metamorphosis. They develop through three main stages without a pupal stage.</p>
+            <div class="life-cycle-grid">
+                <article class="life-stage">
+                    <img src="assets/grasshopper-egg.jpg" alt="Grasshopper eggs">
+                    <h4>01. Egg</h4>
+                    <p>The female lays eggs in the soil, often in a protective egg pod.</p>
+                </article>
+                <article class="life-stage">
+                    <img src="assets/grasshopper-nymph.jpg" alt="Grasshopper nymph">
+                    <h4>02. Nymph</h4>
+                    <p>The young grasshopper looks like a small adult but has no fully developed wings. It grows by moulting several times.</p>
+                </article>
+                <article class="life-stage">
+                    <img src="assets/grasshopper-adult.jpg" alt="Adult grasshopper">
+                    <h4>03. Adult</h4>
+                    <p>The adult develops fully formed wings and can reproduce.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h3>Behaviour and Adaptations</h3>
+            <p>Grasshoppers use their powerful hind legs to jump away from danger. Their colours help many species camouflage among plants. Some grasshoppers also produce sounds by rubbing body parts together or by interacting with their wings.</p>
+        </section>
+
+        <section>
+            <h3>Ecological Importance and Conservation</h3>
+            <p>Grasshoppers are an important food source for birds, reptiles and other animals. They also influence plant growth by feeding on vegetation. However, some species, such as migratory locusts, can form large swarms that damage crops.</p>
+        </section>
+
+        <section>
+            <h3>Interesting Facts</h3>
+            <ul>
+                <li>Grasshoppers have six legs and two antennae.</li>
+                <li>Their hind legs are much stronger than their front legs.</li>
+                <li>They hear sounds using an organ called a tympanum.</li>
+                <li>They grow by shedding their outer covering.</li>
+                <li>Some grasshoppers can travel long distances when flying.</li>
+            </ul>
+        </section>
+        <footer>
+    <p>WILDLIFE EXPLORER • Explore • Discover • Learn</p>
+</footer>
+    </main>
+
+
+    <script src="grasshopper-audio.js"></script>
+</body>
+</html>

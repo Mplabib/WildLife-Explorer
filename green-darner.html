@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Darner Dragonfly | Wildlife Explorer</title>
+    <link rel="stylesheet" href="green-darner.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>WILDLIFE EXPLORER</h2>
+    <a href="insect-world.html">← Back to Insect World</a>
+</nav>
+
+<header class="animal-hero">
+    <div class="hero-image">
+        <img src="assets/green-darner.jpg" alt="Green Darner Dragonfly">
+    </div>
+
+    <div class="hero-content">
+        <p class="hero-label">INSECT PROFILE</p>
+        <h1>GREEN DARNER</h1>
+        <h2>Dragonfly</h2>
+        <p class="scientific-name">Anax junius</p>
+
+        <p class="hero-description">
+            The Green Darner is a large and powerful dragonfly known for
+            its bright green thorax, long body and remarkable flying
+            abilities. It is an important predator of smaller flying insects.
+        </p>
+
+        <div class="audio-controls">
+            <select id="voice-language">
+                <option value="en-US">English</option>
+                <option value="bn-BD">বাংলা (Bangla)</option>
+            </select>
+
+            <button onclick="speakDescription()">▶ Listen</button>
+            <button onclick="pauseDescription()">Ⅱ Pause</button>
+            <button onclick="stopDescription()">■ Stop</button>
+        </div>
+    </div>
+</header>
+
+<main class="animal-details-panel">
+
+    <div class="profile-heading">
+        <p>DISCOVER THE SPECIES</p>
+        <h2>Green Darner Dragonfly Profile</h2>
+        <p>Explore its biology, habitat, behaviour and ecological importance.</p>
+    </div>
+
+    <!-- QUICK FACTS -->
+    <section class="profile-section">
+        <h2>1. Quick Facts</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Common Name</h3>
+                <p>Green Darner Dragonfly</p>
+            </div>
+            <div class="info-card">
+                <h3>Scientific Name</h3>
+                <p>Anax junius</p>
+            </div>
+            <div class="info-card">
+                <h3>Animal Group</h3>
+                <p>Insect</p>
+            </div>
+            <div class="info-card">
+                <h3>Order</h3>
+                <p>Odonata</p>
+            </div>
+            <div class="info-card">
+                <h3>Family</h3>
+                <p>Aeshnidae</p>
+            </div>
+            <div class="info-card">
+                <h3>Diet</h3>
+                <p>Carnivorous — eats other small animals, especially insects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLASSIFICATION -->
+    <section class="profile-section">
+        <h2>2. Scientific Classification</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Kingdom</h3>
+                <p>Animalia</p>
+            </div>
+            <div class="info-card">
+                <h3>Phylum</h3>
+                <p>Arthropoda</p>
+            </div>
+            <div class="info-card">
+                <h3>Class</h3>
+                <p>Insecta</p>
+            </div>
+            <div class="info-card">
+                <h3>Order</h3>
+                <p>Odonata</p>
+            </div>
+            <div class="info-card">
+                <h3>Family</h3>
+                <p>Aeshnidae</p>
+            </div>
+            <div class="info-card">
+                <h3>Genus</h3>
+                <p>Anax</p>
+            </div>
+            <div class="info-card">
+                <h3>Species</h3>
+                <p>Anax junius</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHYSICAL CHARACTERISTICS -->
+    <section class="profile-section">
+        <h2>3. Physical Characteristics</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Body Structure</h3>
+                <p>It has a long, slender body divided into three main sections: head, thorax and abdomen.</p>
+            </div>
+            <div class="info-card">
+                <h3>Colour</h3>
+                <p>Adults usually have a bright green thorax. Males have a blue abdomen, while females usually have a reddish-brown abdomen.</p>
+            </div>
+            <div class="info-card">
+                <h3>Wings</h3>
+                <p>It has two pairs of strong, transparent wings that can move independently.</p>
+            </div>
+            <div class="info-card">
+                <h3>Eyes</h3>
+                <p>Its large compound eyes help it detect movement and locate prey while flying.</p>
+            </div>
+            <div class="info-card">
+                <h3>Legs</h3>
+                <p>Its spiny legs help it catch and hold small flying insects.</p>
+            </div>
+            <div class="info-card">
+                <h3>Flight</h3>
+                <p>It is a strong flyer capable of hovering, changing direction and flying long distances.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HABITAT -->
+    <section class="profile-section">
+        <h2>4. Habitat and Distribution</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Freshwater Habitats</h3>
+                <p>It commonly breeds in ponds, lakes, marshes and other freshwater environments.</p>
+            </div>
+            <div class="info-card">
+                <h3>Vegetation</h3>
+                <p>Aquatic plants provide places for eggs and shelter for developing nymphs.</p>
+            </div>
+            <div class="info-card">
+                <h3>Distribution</h3>
+                <p>It is widely distributed across North America and parts of Central America and the Caribbean.</p>
+            </div>
+            <div class="info-card">
+                <h3>Migration</h3>
+                <p>Some Green Darners migrate seasonally across large distances.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIET -->
+    <section class="profile-section">
+        <h2>5. Diet and Feeding Habits</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Adult Diet</h3>
+                <p>Adults catch mosquitoes, flies, moths and other small flying insects.</p>
+            </div>
+            <div class="info-card">
+                <h3>Nymph Diet</h3>
+                <p>Young nymphs hunt aquatic insects, mosquito larvae and other small aquatic animals.</p>
+            </div>
+            <div class="info-card">
+                <h3>Hunting Method</h3>
+                <p>Adults catch prey while flying and use their spiny legs to hold it.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIFE CYCLE -->
+    <section class="profile-section">
+        <h2>6. Life Cycle</h2>
+        <p class="section-intro">
+            Green Darners undergo incomplete metamorphosis. Their life
+            cycle has three main stages.
+        </p>
+
+        <div class="life-cycle-grid">
+
+            <div class="life-stage">
+                <img src="assets/green-darner-egg.jpg" alt="Green Darner eggs">
+                <h3>1. Egg</h3>
+                <p>The female lays eggs in aquatic plant tissue or other suitable plant material near water.</p>
+            </div>
+
+            <div class="life-stage">
+                <img src="assets/green-darner-nymph.jpg" alt="Green Darner nymph">
+                <h3>2. Nymph</h3>
+                <p>The young dragonfly lives underwater, hunts small aquatic animals and grows through several moults.</p>
+            </div>
+
+            <div class="life-stage">
+                <img src="assets/green-darner-adult.jpg" alt="Adult Green Darner">
+                <h3>3. Adult</h3>
+                <p>The adult emerges from the water, develops strong wings and begins flying and hunting insects.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BEHAVIOUR -->
+    <section class="profile-section">
+        <h2>7. Behaviour and Adaptations</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Excellent Vision</h3>
+                <p>Its large compound eyes provide a wide field of vision to help detect prey and movement.</p>
+            </div>
+            <div class="info-card">
+                <h3>Powerful Flight</h3>
+                <p>Its four wings allow it to hover, turn quickly and move in different directions.</p>
+            </div>
+            <div class="info-card">
+                <h3>Predatory Behaviour</h3>
+                <p>It is an active hunter that catches smaller insects while flying.</p>
+            </div>
+            <div class="info-card">
+                <h3>Migration</h3>
+                <p>Some individuals travel long distances during seasonal migration.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ECOLOGICAL IMPORTANCE -->
+    <section class="profile-section">
+        <h2>8. Ecological Importance and Conservation</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Natural Pest Control</h3>
+                <p>It helps control populations of mosquitoes and other small insects.</p>
+            </div>
+            <div class="info-card">
+                <h3>Food Web</h3>
+                <p>It is both a predator and prey, helping maintain balance in aquatic and terrestrial food webs.</p>
+            </div>
+            <div class="info-card">
+                <h3>Habitat Protection</h3>
+                <p>Healthy ponds, wetlands and clean freshwater habitats support its life cycle.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERESTING FACTS -->
+    <section class="profile-section">
+        <h2>9. Interesting Facts</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Four Wings</h3>
+                <p>Its four wings can work independently, giving it excellent control in the air.</p>
+            </div>
+            <div class="info-card">
+                <h3>Underwater Hunter</h3>
+                <p>Its nymph spends its early life underwater and catches prey there.</p>
+            </div>
+            <div class="info-card">
+                <h3>Long-Distance Traveller</h3>
+                <p>Some Green Darners take part in impressive seasonal migrations.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+    <p>WILDLIFE EXPLORER • Explore • Discover • Learn</p>
+</footer>
+</main>
+
+<script src="green-darner-audio.js"></script>
+</body>
+</html>

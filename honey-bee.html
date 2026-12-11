@@ -1,0 +1,600 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honey Bee | Wildlife Explorer</title>
+    <link rel="stylesheet" href="honey-bee.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">WILDLIFE EXPLORER</a>
+        <a href="insect-world.html" class="back-link">← Back to Insect World</a>
+    </nav>
+
+    <!-- ANIMAL HERO -->
+    <header class="animal-hero">
+        <div class="animal-photo-box">
+            <img src="assets/honey-bee.jpg" alt="Honey Bee">
+        </div>
+
+        <div class="hero-content">
+            <p class="subtitle">INSECT PROFILE</p>
+            <h1>HONEY BEE</h1>
+            <p class="scientific-name">Apis mellifera</p>
+
+            <p class="hero-description">
+                The Honey Bee is a social insect famous for producing
+                honey and helping flowering plants through pollination.
+                It lives in organized colonies where different members
+                perform different tasks.
+            </p>
+            <div class="audio-controls">
+    <select id="voice-language">
+        <option value="en-US">English</option>
+        <option value="bn-BD">বাংলা (Bangla)</option>
+    </select>
+
+    <button onclick="speakDescription()">▶ Listen</button>
+    <button onclick="pauseDescription()">Ⅱ Pause</button>
+    <button onclick="stopDescription()">■ Stop</button>
+</div>
+        </div>
+    </header>
+
+   <main class="animal-details-panel">
+
+    <div class="profile-panel-heading">
+        <p>WILDLIFE ENCYCLOPEDIA</p>
+        <h2>HONEY BEE — COMPLETE PROFILE</h2>
+        <span>Explore everything about this fascinating insect.</span>
+    </div>
+
+    
+<!-- QUICK FACTS -->
+<section class="quick-facts">
+    <h2>Quick Facts About Honey Bees</h2>
+
+    <div class="facts-grid">
+
+        <div class="fact-card">
+            <h3>Scientific Name</h3>
+            <p>Apis mellifera</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>Animal Group</h3>
+            <p>Insect</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>Diet</h3>
+            <p>Nectar and Pollen</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>Habitat</h3>
+            <p>Hives and Flower-rich Areas</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>Social Structure</h3>
+            <p>Organized Colonies</p>
+        </div>
+
+        <div class="fact-card">
+            <h3>Important Role</h3>
+            <p>Pollination</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SCIENTIFIC CLASSIFICATION -->
+<section class="classification-section">
+    <h2>Scientific Classification</h2>
+
+    <p>
+        The Honey Bee belongs to the animal kingdom and is
+        classified as an insect in the order Hymenoptera.
+        Its scientific classification helps identify its
+        place in the natural world.
+    </p>
+
+    <div class="classification-list">
+        <p><strong>Kingdom</strong> <span>Animalia</span></p>
+        <p><strong>Phylum</strong> <span>Arthropoda</span></p>
+        <p><strong>Class</strong> <span>Insecta</span></p>
+        <p><strong>Order</strong> <span>Hymenoptera</span></p>
+        <p><strong>Family</strong> <span>Apidae</span></p>
+        <p><strong>Genus</strong> <span>Apis</span></p>
+        <p><strong>Species</strong> <span>Apis mellifera</span></p>
+    </div>
+</section>
+
+<!-- PHYSICAL CHARACTERISTICS -->
+<section class="physical-characteristics">
+    <h2>Physical Characteristics</h2>
+
+
+    <p>
+        The Honey Bee (Apis mellifera) has a segmented body
+        covered with tiny hairs. Its body is divided into
+        three main sections: the head, thorax and abdomen.
+        It also has wings, legs and specialized sensory organs.
+    </p>
+
+    <div class="body-parts-grid">
+
+        <div class="body-part-card">
+            <h3>01. Head</h3>
+            <p>
+                Contains two compound eyes, three simple eyes,
+                a pair of antennae and mouthparts used for
+                collecting nectar and handling food.
+            </p>
+        </div>
+
+        <div class="body-part-card">
+            <h3>02. Thorax</h3>
+            <p>
+                The middle body section. It contains the
+                muscles that control the bee's wings and legs.
+            </p>
+        </div>
+
+        <div class="body-part-card">
+            <h3>03. Abdomen</h3>
+            <p>
+                The rear body section. It contains important
+                digestive and reproductive organs. Worker
+                honey bees also have a sting.
+            </p>
+        </div>
+
+        <div class="body-part-card">
+            <h3>04. Wings</h3>
+            <p>
+                Honey bees have two pairs of wings that work
+                together during flight.
+            </p>
+        </div>
+
+        <div class="body-part-card">
+            <h3>05. Legs</h3>
+            <p>
+                Honey bees have six legs. Worker bees use
+                specialized structures on their hind legs
+                to carry pollen.
+            </p>
+        </div>
+
+        <div class="body-part-card">
+            <h3>06. Antennae</h3>
+            <p>
+                These sensory organs help honey bees detect
+                smells, touch and information about their
+                surroundings.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- HABITAT AND DISTRIBUTION -->
+<section class="habitat-section">
+    <h2>Habitat and Distribution</h2>
+
+    <p>
+        Honey Bees (Apis mellifera) originally came from
+        parts of Africa, Europe and western Asia. Today,
+        they are found in many regions around the world.
+        They can survive in different environments where
+        suitable flowers and nesting places are available.
+    </p>
+
+    <div class="habitat-info-grid">
+
+        <div class="habitat-info-card">
+            <h3>01. Natural Habitat</h3>
+            <p>
+                Wild honey bees commonly build nests in
+                tree cavities, hollow spaces and other
+                sheltered locations.
+            </p>
+        </div>
+
+        <div class="habitat-info-card">
+            <h3>02. Geographical Distribution</h3>
+            <p>
+                Honey Bees are now found across many
+                continents, including Asia, Europe,
+                Africa, Australia and the Americas.
+            </p>
+        </div>
+
+        <div class="habitat-info-card">
+            <h3>03. Preferred Environment</h3>
+            <p>
+                They prefer areas with flowering plants,
+                suitable temperatures and access to
+                water.
+            </p>
+        </div>
+
+        <div class="habitat-info-card">
+            <h3>04. Nesting Places</h3>
+            <p>
+                Honey Bee colonies live in protected
+                nests. Beekeepers also provide specially
+                designed wooden or other artificial hives.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- DIET AND FEEDING HABITS -->
+<section class="diet-section">
+    <h2>Diet and Feeding Habits</h2>
+
+    <p>
+        Honey Bees depend mainly on flowers for food.
+        Nectar provides carbohydrates for energy, while
+        pollen supplies proteins, fats and other nutrients.
+        Different members of a colony may have different
+        feeding needs.
+    </p>
+
+    <div class="diet-info-grid">
+
+        <div class="diet-info-card">
+            <h3>01. Nectar</h3>
+            <p>
+                Worker bees collect sugary nectar from
+                flowers. It provides energy and is also
+                used to produce honey.
+            </p>
+        </div>
+
+        <div class="diet-info-card">
+            <h3>02. Pollen</h3>
+            <p>
+                Pollen is an important source of protein,
+                fats, vitamins and minerals. Worker bees
+                collect it and carry it back to the hive.
+            </p>
+        </div>
+
+        <div class="diet-info-card">
+            <h3>03. Honey Production</h3>
+            <p>
+                Bees process collected nectar and store
+                the resulting honey in wax cells. Honey
+                provides food for the colony.
+            </p>
+        </div>
+
+        <div class="diet-info-card">
+            <h3>04. Feeding the Larvae</h3>
+            <p>
+                Young larvae receive food from worker
+                bees. Their diet changes as they grow.
+                Future queens receive a special food
+                called royal jelly.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- LIFE CYCLE -->
+<section class="life-cycle">
+    <h2>Life Cycle of a Honey Bee</h2>
+
+    <p>
+        Honey Bees develop through four main stages.
+        This process is known as complete metamorphosis.
+        The time needed to develop depends on the bee's
+        role in the colony.
+    </p>
+
+    <div class="life-cycle-grid">
+
+        <div class="life-stage-card">
+            <div class="stage-number">01</div>
+            <h3>Egg</h3>
+            <p>
+                The queen lays tiny eggs inside the
+                hexagonal cells of the honeycomb.
+            </p>
+        </div>
+
+        <div class="life-stage-card">
+            <div class="stage-number">02</div>
+            <h3>Larva</h3>
+            <p>
+                The egg hatches into a larva. Worker
+                bees feed it as it grows.
+            </p>
+        </div>
+
+        <div class="life-stage-card">
+            <div class="stage-number">03</div>
+            <h3>Pupa</h3>
+            <p>
+                The larva develops inside a capped
+                honeycomb cell and transforms into
+                an adult bee.
+            </p>
+        </div>
+
+        <div class="life-stage-card">
+            <div class="stage-number">04</div>
+            <h3>Adult</h3>
+            <p>
+                The adult bee emerges from its cell.
+                It becomes a worker, drone or queen
+                depending on its development.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- COLONY STRUCTURE -->
+<section class="colony-section">
+    <h2>Colony Structure and Social Organization</h2>
+
+    <p>
+        A honey bee colony is an organized social community.
+        It usually contains one queen, thousands of worker
+        bees and, during certain seasons, male bees called
+        drones. Each group has a different role.
+    </p>
+
+    <div class="colony-grid">
+
+        <div class="colony-card">
+            <h3>01. Queen Bee</h3>
+            <p>
+                The queen is the main reproductive female
+                in the colony. Her primary role is laying
+                eggs to maintain the population.
+            </p>
+        </div>
+
+        <div class="colony-card">
+            <h3>02. Worker Bees</h3>
+            <p>
+                Worker bees are females that usually do
+                not reproduce. They collect nectar and
+                pollen, build honeycomb, care for young
+                bees and protect the colony.
+            </p>
+        </div>
+
+        <div class="colony-card">
+            <h3>03. Drones</h3>
+            <p>
+                Drones are male honey bees. Their main
+                biological role is to mate with a queen
+                during her reproductive flights.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- COLONY STRUCTURE -->
+<section class="colony-section">
+    <h2>Colony Structure and Social Organization</h2>
+
+    <p>
+        A honey bee colony is an organized social community.
+        It usually contains one queen, thousands of worker
+        bees and, during certain seasons, male bees called
+        drones. Each group has a different role.
+    </p>
+
+    <div class="colony-grid">
+
+        <div class="colony-card">
+            <h3>01. Queen Bee</h3>
+            <p>
+                The queen is the main reproductive female
+                in the colony. Her primary role is laying
+                eggs to maintain the population.
+            </p>
+        </div>
+
+        <div class="colony-card">
+            <h3>02. Worker Bees</h3>
+            <p>
+                Worker bees are females that usually do
+                not reproduce. They collect nectar and
+                pollen, build honeycomb, care for young
+                bees and protect the colony.
+            </p>
+        </div>
+
+        <div class="colony-card">
+            <h3>03. Drones</h3>
+            <p>
+                Drones are male honey bees. Their main
+                biological role is to mate with a queen
+                during her reproductive flights.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- BEHAVIOUR AND ADAPTATIONS -->
+<section class="behaviour-section">
+    <h2>Behaviour and Adaptations</h2>
+
+    <p>
+        Honey Bees have developed special behaviours and
+        adaptations that help them find food, communicate
+        with other bees and survive as a colony.
+    </p>
+
+    <div class="behaviour-grid">
+
+        <div class="behaviour-card">
+            <h3>01. Waggle Dance</h3>
+            <p>
+                Worker bees perform a special movement
+                called the waggle dance to communicate
+                the direction and distance of food sources
+                to other bees.
+            </p>
+        </div>
+
+        <div class="behaviour-card">
+            <h3>02. Communication</h3>
+            <p>
+                Honey Bees communicate through movements,
+                chemical signals called pheromones and
+                other sensory signals.
+            </p>
+        </div>
+
+        <div class="behaviour-card">
+            <h3>03. Pollen Collection</h3>
+            <p>
+                Worker bees have special structures on
+                their hind legs that help them carry pollen
+                back to the hive.
+            </p>
+        </div>
+
+        <div class="behaviour-card">
+            <h3>04. Colony Defence</h3>
+            <p>
+                Worker bees protect their colony from
+                threats. They can use their stings as
+                a defence mechanism.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ECOLOGICAL IMPORTANCE AND CONSERVATION -->
+<section class="conservation-section">
+    <h2>Ecological Importance and Conservation</h2>
+
+    <p>
+        Honey Bees play an important role in ecosystems
+        through pollination. However, they face several
+        environmental challenges that can affect their
+        health and survival.
+    </p>
+
+    <div class="conservation-grid">
+
+        <div class="conservation-card">
+            <h3>01. Pollination</h3>
+            <p>
+                While collecting nectar and pollen, honey
+                bees transfer pollen between flowers.
+                This helps many flowering plants reproduce.
+            </p>
+        </div>
+
+        <div class="conservation-card">
+            <h3>02. Agriculture</h3>
+            <p>
+                Honey Bees help pollinate many crops,
+                supporting agricultural production and
+                the growth of fruits, vegetables and seeds.
+            </p>
+        </div>
+
+        <div class="conservation-card">
+            <h3>03. Major Threats</h3>
+            <p>
+                Pesticide exposure, parasites, diseases,
+                habitat loss and environmental changes
+                can threaten honey bee colonies.
+            </p>
+        </div>
+
+        <div class="conservation-card">
+            <h3>04. Conservation Efforts</h3>
+            <p>
+                Planting diverse flowering plants,
+                protecting habitats, using pesticides
+                responsibly and supporting healthy
+                beekeeping can help honey bees.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- INTERESTING FACTS -->
+<section class="interesting-facts-section">
+    <h2>Interesting Facts About Honey Bees</h2>
+
+    <p>
+        Honey Bees have many fascinating abilities.
+        Here are some remarkable facts about their
+        biology and social behaviour.
+    </p>
+
+    <div class="interesting-facts-grid">
+
+        <div class="interesting-fact-card">
+            <span>01</span>
+            <h3>Six Legs</h3>
+            <p>Like other insects, honey bees have six legs and three main body sections.</p>
+        </div>
+
+        <div class="interesting-fact-card">
+            <span>02</span>
+            <h3>Waggle Dance</h3>
+            <p>They use a special dance to share information about food locations.</p>
+        </div>
+
+        <div class="interesting-fact-card">
+            <span>03</span>
+            <h3>Honeycomb</h3>
+            <p>They build wax honeycombs containing many hexagonal cells.</p>
+        </div>
+
+        <div class="interesting-fact-card">
+            <span>04</span>
+            <h3>Different Roles</h3>
+            <p>Queens, workers and drones have different roles in the colony.</p>
+        </div>
+
+        <div class="interesting-fact-card">
+            <span>05</span>
+            <h3>Excellent Navigation</h3>
+            <p>Honey Bees use sunlight and environmental cues to help navigate.</p>
+        </div>
+
+        <div class="interesting-fact-card">
+            <span>06</span>
+            <h3>Important Pollinators</h3>
+            <p>They help many flowering plants reproduce by transferring pollen.</p>
+        </div>
+
+    </div>
+</section>
+<footer>
+    <p>WILDLIFE EXPLORER • Explore • Discover • Learn</p>
+</footer>
+
+</main>
+
+<script src="honey-bee-audio.js"></script>
+
+</body>
+</html>

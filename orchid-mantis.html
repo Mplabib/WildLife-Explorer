@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orchid Mantis | Wildlife Explorer</title>
+    <link rel="stylesheet" href="orchid-mantis.css">
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="animal-hero">
+
+        <nav class="navbar">
+            <a href="insect-world.html">← Back to Insect World</a>
+        </nav>
+
+        <div class="hero-content">
+
+            <img src="assets/orchid-mantis.jpg" alt="Orchid Mantis">
+
+            <h1>ORCHID MANTIS</h1>
+
+            <h3 class="scientific-name">
+                <i>Hymenopus coronatus</i>
+            </h3>
+
+            <p>
+                A remarkable insect famous for its beautiful flower-like
+                appearance. The orchid mantis uses its unusual body shape
+                and colours to blend into flowers and catch unsuspecting prey.
+            </p>
+
+            <div class="voice-controls">
+
+                <select id="language">
+                    <option value="en-US">English</option>
+                    <option value="bn-BD">Bangla</option>
+                </select>
+
+                <button onclick="speakIntroduction()">Listen</button>
+                <button onclick="pauseSpeech()">Pause</button>
+                <button onclick="stopSpeech()">Stop</button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN PROFILE -->
+    <main class="animal-details-panel">
+
+        <h2>ORCHID MANTIS PROFILE</h2>
+
+        <!-- QUICK FACTS -->
+        <section class="info-section">
+            <h3>Quick Facts</h3>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Common Name</h4>
+                    <p>Orchid Mantis</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Scientific Name</h4>
+                    <p><i>Hymenopus coronatus</i></p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Animal Group</h4>
+                    <p>Insect</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Order</h4>
+                    <p>Mantodea</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Family</h4>
+                    <p>Hymenopodidae</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Life Cycle</h4>
+                    <p>Egg → Nymph → Adult</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SCIENTIFIC CLASSIFICATION -->
+        <section class="info-section">
+            <h3>Scientific Classification</h3>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Kingdom</h4>
+                    <p>Animalia</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Phylum</h4>
+                    <p>Arthropoda</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Class</h4>
+                    <p>Insecta</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Order</h4>
+                    <p>Mantodea</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Family</h4>
+                    <p>Hymenopodidae</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Genus</h4>
+                    <p>Hymenopus</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Species</h4>
+                    <p><i>Hymenopus coronatus</i></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PHYSICAL CHARACTERISTICS -->
+        <section class="info-section">
+            <h3>Physical Characteristics</h3>
+
+            <p>
+                The orchid mantis has a beautiful body that resembles
+                parts of an orchid flower. Its colour can range from
+                white to pink, helping it blend into its surroundings.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Flower-like Appearance</h4>
+                    <p>
+                        Its legs have broad, petal-like extensions
+                        that make it resemble a flower.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Body Colour</h4>
+                    <p>
+                        Its body may have white, pink or pale
+                        colours that help it blend into flowers.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Eyes</h4>
+                    <p>
+                        It has two large compound eyes that help
+                        it detect movement and locate prey.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Front Legs</h4>
+                    <p>
+                        Its front legs are specially adapted
+                        for grabbing and holding prey.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HABITAT AND DISTRIBUTION -->
+        <section class="info-section">
+            <h3>Habitat and Distribution</h3>
+
+            <p>
+                The orchid mantis is native to parts of Southeast Asia.
+                It lives among flowers, shrubs and other vegetation
+                where its appearance helps it remain camouflaged.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Tropical Forests</h4>
+                    <p>
+                        It can live in warm tropical environments
+                        with plenty of vegetation.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Flowering Plants</h4>
+                    <p>
+                        It often stays among flowers where its
+                        appearance helps it blend into the surroundings.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Geographical Range</h4>
+                    <p>
+                        It is found in parts of Southeast Asia,
+                        including Malaysia and Indonesia.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DIET AND FEEDING HABITS -->
+        <section class="info-section">
+            <h3>Diet and Feeding Habits</h3>
+
+            <p>
+                The orchid mantis is a carnivorous insect.
+                It waits patiently for small animals to come close
+                before catching them with its powerful front legs.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Flying Insects</h4>
+                    <p>
+                        It may catch flies, butterflies and other
+                        small flying insects.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Ambush Hunting</h4>
+                    <p>
+                        It often remains still among flowers
+                        and waits for prey to approach.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Grabbing Prey</h4>
+                    <p>
+                        Its spiny front legs help it quickly
+                        catch and hold its food.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- LIFE CYCLE -->
+        <section class="info-section">
+            <h3>Life Cycle</h3>
+
+            <p>
+                The orchid mantis undergoes incomplete metamorphosis.
+                It develops through three main stages: egg, nymph
+                and adult. It does not have a pupal stage.
+            </p>
+
+            <div class="life-cycle-grid">
+
+                <div class="life-stage">
+                    <img src="assets/orchid-mantis-egg.jpg"
+                         alt="Orchid mantis egg case">
+                    <h4>01. Egg</h4>
+                    <p>
+                        The female lays her eggs inside a protective
+                        foamy case called an ootheca. Young mantises
+                        hatch from the case.
+                    </p>
+                </div>
+
+                <div class="life-stage">
+                    <img src="assets/orchid-mantis-nymph.jpg"
+                         alt="Young orchid mantis nymph">
+                    <h4>02. Nymph</h4>
+                    <p>
+                        The young mantis looks like a small version
+                        of the adult. It grows by shedding its
+                        outer covering several times.
+                    </p>
+                </div>
+
+                <div class="life-stage">
+                    <img src="assets/orchid-mantis-adult.jpg"
+                         alt="Adult orchid mantis">
+                    <h4>03. Adult</h4>
+                    <p>
+                        The fully grown mantis develops its adult
+                        features and becomes capable of reproduction.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BEHAVIOUR AND ADAPTATIONS -->
+        <section class="info-section">
+            <h3>Behaviour and Adaptations</h3>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Flower Mimicry</h4>
+                    <p>
+                        Its flower-like appearance helps it blend
+                        into flowering plants.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Ambush Predator</h4>
+                    <p>
+                        It often waits quietly for prey instead
+                        of actively chasing it.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Powerful Front Legs</h4>
+                    <p>
+                        Its specially adapted front legs help it
+                        capture insects quickly.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Vision</h4>
+                    <p>
+                        Its compound eyes help it notice movement
+                        and judge the position of nearby prey.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ECOLOGICAL IMPORTANCE AND CONSERVATION -->
+        <section class="info-section">
+            <h3>Ecological Importance and Conservation</h3>
+
+            <p>
+                Orchid mantises are predators that contribute
+                to the balance of insect communities in their habitats.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Natural Predator</h4>
+                    <p>
+                        It feeds on other insects and forms part
+                        of the natural food web.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Food Web</h4>
+                    <p>
+                        It is also part of the diet of some
+                        larger animals in its ecosystem.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Habitat Protection</h4>
+                    <p>
+                        Protecting tropical vegetation and natural
+                        habitats helps support insect diversity.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INTERESTING FACTS -->
+        <section class="info-section">
+            <h3>Interesting Facts</h3>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>01. Living Flower</h4>
+                    <p>
+                        Its unusual appearance makes it look
+                        surprisingly similar to an orchid flower.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>02. Different Sizes</h4>
+                    <p>
+                        Females are generally larger than males.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>03. No Pupal Stage</h4>
+                    <p>
+                        Unlike butterflies, it develops without
+                        forming a pupa.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>04. Clever Camouflage</h4>
+                    <p>
+                        Its flower-like body helps it hide
+                        while waiting for prey.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+        <footer>
+    <p>WILDLIFE EXPLORER • Explore • Discover • Learn</p>
+</footer>
+
+    </main>
+
+    <script src="orchid-mantis-audio.js"></script>
+
+</body>
+</html>

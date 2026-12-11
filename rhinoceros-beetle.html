@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhinoceros Beetle | Wildlife Explorer</title>
+    <link rel="stylesheet" href="rhinoceros-beetle.css">
+</head>
+
+<body>
+
+    <header class="animal-hero">
+
+        <nav class="navbar">
+            <a href="insect-world.html">← Back to Insect World</a>
+        </nav>
+
+        <div class="hero-content">
+
+            <img src="assets/rhinoceros-beetle.jpg" alt="Rhinoceros Beetle">
+
+            <h1>RHINOCEROS BEETLE</h1>
+
+            <h3 class="scientific-name"><i>Oryctes nasicornis</i></h3>
+
+            <p>
+                A powerful beetle famous for the horn-like structure on the
+                head of males. It belongs to a remarkable group of insects
+                known for their strength and unusual appearance.
+            </p>
+
+            <div class="voice-controls">
+                <select id="language">
+                    <option value="en-US">English</option>
+                    <option value="bn-BD">Bangla</option>
+                </select>
+
+                <button onclick="speakIntroduction()">Listen</button>
+                <button onclick="pauseSpeech()">Pause</button>
+                <button onclick="stopSpeech()">Stop</button>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main class="animal-details-panel">
+
+        <h2>RHINOCEROS BEETLE PROFILE</h2>
+
+        <!-- QUICK FACTS -->
+        <section class="info-section">
+            <h3>Quick Facts</h3>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Common Name</h4>
+                    <p>European Rhinoceros Beetle</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Scientific Name</h4>
+                    <p><i>Oryctes nasicornis</i></p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Animal Group</h4>
+                    <p>Insect</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Order</h4>
+                    <p>Coleoptera</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Family</h4>
+                    <p>Scarabaeidae</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Life Cycle</h4>
+                    <p>Egg → Larva → Pupa → Adult</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SCIENTIFIC CLASSIFICATION -->
+        <section class="info-section">
+            <h3>Scientific Classification</h3>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Kingdom</h4>
+                    <p>Animalia</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Phylum</h4>
+                    <p>Arthropoda</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Class</h4>
+                    <p>Insecta</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Order</h4>
+                    <p>Coleoptera</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Family</h4>
+                    <p>Scarabaeidae</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Genus</h4>
+                    <p>Oryctes</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Species</h4>
+                    <p><i>Oryctes nasicornis</i></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PHYSICAL CHARACTERISTICS -->
+        <section class="info-section">
+            <h3>Physical Characteristics</h3>
+
+            <p>
+                The European rhinoceros beetle is a large and strong beetle
+                with a thick, oval-shaped body. Its body is usually reddish-brown
+                or dark brown and protected by a hard outer covering.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Body Structure</h4>
+                    <p>
+                        It has a strong body protected by a hard
+                        outer covering called an exoskeleton.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Horn</h4>
+                    <p>
+                        Males have a prominent horn-like projection
+                        on their head. Females usually have a much
+                        smaller horn or bump.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Colour</h4>
+                    <p>
+                        Its body is commonly reddish-brown to dark
+                        brown with a shiny appearance.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Legs</h4>
+                    <p>
+                        It has six strong legs that help it grip
+                        surfaces and move through soil and decaying wood.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HABITAT AND DISTRIBUTION -->
+        <section class="info-section">
+            <h3>Habitat and Distribution</h3>
+
+            <p>
+                The European rhinoceros beetle lives in parts of Europe
+                and nearby regions of western Asia and North Africa.
+                It is commonly associated with places where decaying
+                organic material is available.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Woodlands</h4>
+                    <p>
+                        It can be found in woodland areas where
+                        decaying trees and plant material provide food
+                        for its developing larvae.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Compost Areas</h4>
+                    <p>
+                        Its larvae may develop in compost heaps
+                        containing decomposing plant material.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Decaying Wood</h4>
+                    <p>
+                        Rotting wood and other decomposing organic
+                        matter provide important resources for larvae.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DIET AND FEEDING HABITS -->
+        <section class="info-section">
+            <h3>Diet and Feeding Habits</h3>
+
+            <p>
+                The feeding habits of the rhinoceros beetle change
+                during its life cycle. Larvae mainly feed on
+                decomposing organic materials.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Larval Diet</h4>
+                    <p>
+                        The larvae feed on decaying wood, rotting
+                        plant material and other decomposing organic matter.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Adult Diet</h4>
+                    <p>
+                        Adults may feed on tree sap and other
+                        plant liquids.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Feeding Role</h4>
+                    <p>
+                        By consuming decomposing materials, the
+                        larvae help recycle nutrients in the environment.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- LIFE CYCLE -->
+        <section class="info-section">
+            <h3>Life Cycle</h3>
+
+            <p>
+                The European rhinoceros beetle undergoes complete
+                metamorphosis. Its life cycle has four stages:
+                egg, larva, pupa and adult.
+            </p>
+
+            <div class="life-cycle-grid">
+
+                <div class="life-stage">
+                    <img src="assets/rhinoceros-beetle-egg.jpg" alt="Rhinoceros beetle eggs">
+                    <h4>01. Egg</h4>
+                    <p>
+                        The female lays eggs in suitable places
+                        containing decaying organic material.
+                    </p>
+                </div>
+
+                <div class="life-stage">
+                    <img src="assets/rhinoceros-beetle-larva.jpg" alt="Rhinoceros beetle larva">
+                    <h4>02. Larva</h4>
+                    <p>
+                        The larva is a large, curved grub that
+                        feeds on decomposing organic material and grows.
+                    </p>
+                </div>
+
+                <div class="life-stage">
+                    <img src="assets/rhinoceros-beetle-pupa.jpg" alt="Rhinoceros beetle pupa">
+                    <h4>03. Pupa</h4>
+                    <p>
+                        During this stage, the larva transforms
+                        into an adult beetle inside a protective chamber.
+                    </p>
+                </div>
+
+                <div class="life-stage">
+                    <img src="assets/rhinoceros-beetle-adult.jpg" alt="Adult rhinoceros beetle">
+                    <h4>04. Adult</h4>
+                    <p>
+                        The fully developed beetle emerges with
+                        wings and its characteristic adult body.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BEHAVIOUR AND ADAPTATIONS -->
+        <section class="info-section">
+            <h3>Behaviour and Adaptations</h3>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Male Horn</h4>
+                    <p>
+                        Males use their horns during contests
+                        with other males, often to compete for access
+                        to females.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Strong Body</h4>
+                    <p>
+                        Its sturdy exoskeleton protects its body
+                        and provides support.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Powerful Legs</h4>
+                    <p>
+                        Its strong legs help it grip surfaces
+                        and move through its surroundings.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Night Activity</h4>
+                    <p>
+                        Adults are mainly active during the night
+                        and may be attracted to artificial lights.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ECOLOGICAL IMPORTANCE AND CONSERVATION -->
+        <section class="info-section">
+            <h3>Ecological Importance and Conservation</h3>
+
+            <p>
+                Rhinoceros beetles play a useful role in natural
+                ecosystems, especially during their larval stage.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>Decomposition</h4>
+                    <p>
+                        Larvae help break down decaying wood
+                        and other organic materials.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Nutrient Recycling</h4>
+                    <p>
+                        Their feeding activity helps return nutrients
+                        to the soil as organic material decomposes.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>Habitat Protection</h4>
+                    <p>
+                        Protecting woodlands and natural habitats
+                        helps preserve suitable places for these beetles.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INTERESTING FACTS -->
+        <section class="info-section">
+            <h3>Interesting Facts</h3>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h4>01. Impressive Horn</h4>
+                    <p>
+                        The male's horn gives the beetle its
+                        rhinoceros-like appearance.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>02. Strong Insect</h4>
+                    <p>
+                        Rhinoceros beetles are well known for
+                        their remarkable strength compared with
+                        their body size.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>03. Complete Metamorphosis</h4>
+                    <p>
+                        It changes through four different stages:
+                        egg, larva, pupa and adult.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h4>04. Different Male and Female</h4>
+                    <p>
+                        Males and females can look different
+                        because males have a much larger horn.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+        
+       <footer>
+            <p>WILDLIFE EXPLORER • Explore • Discover • Learn</p>
+        </footer>
+
+    
+    </main>
+
+    <script src="rhinoceros-beetle-audio.js"></script>
+
+</body>
+</html>

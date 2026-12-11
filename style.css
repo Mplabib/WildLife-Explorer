@@ -1,0 +1,306 @@
+
+/* BASIC SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101810;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #101810;
+}
+
+.logo {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #a6c77a;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #d2d9ce;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a6c77a;
+}
+
+.profile-btn {
+    padding: 11px 20px;
+    border: 1px solid #a6c77a;
+    background: transparent;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* HOMEPAGE HERO SECTION */
+
+.hero {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(8, 18, 10, 0.65),
+            rgba(8, 18, 10, 0.15)
+        ),
+        url("./assets/jungle.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #b0d184;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.08;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #b0d184;
+}
+
+.description {
+    max-width: 480px;
+    color: #d1d9cc;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* START BUTTON */
+.start-btn {
+    padding: 16px 30px;
+    background: #a6c77a;
+    border: none;
+    border-radius: 5px;
+    color: #14200f;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background: #c4e69a;
+    transform: translateY(-3px);
+}
+
+/* HERO FOOTER */
+.hero-footer {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: #d0d9ca;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* EXPLORATION WORLDS */
+.worlds {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.worlds h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.world-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.world-card {
+    min-height: 220px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: left;
+    border-radius: 12px;
+    background: #253729;
+    border: 1px solid #40583e;
+    transition: 0.3s;
+}
+.insect-card {
+    background:
+        linear-gradient(
+            0deg,
+            rgba(5, 15, 8, 0.95),
+            rgba(5, 15, 8, 0.05)
+        ),
+        url("./assets/insect.png");
+
+    background-size: cover;
+    background-position: center;
+}
+.forest-card {
+    background:
+        linear-gradient(
+            0deg,
+            rgba(5, 15, 8, 0.95),
+            rgba(5, 15, 8, 0.05)
+        ),
+        url("./assets/forest.png");
+
+    background-size: cover;
+    background-position: center;
+}
+.marine-card {
+    background:
+        linear-gradient(
+            0deg,
+            rgba(5, 15, 8, 0.95),
+            rgba(5, 15, 8, 0.05)
+        ),
+        url("./assets/marine.png");
+
+    background-size: cover;
+    background-position: center;
+}
+.prehistoric-card {
+    background:
+        linear-gradient(
+            0deg,
+            rgba(5, 15, 8, 0.95),
+            rgba(5, 15, 8, 0.05)
+        ),
+        url("./assets/prehistoric.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* GAME STYLE HOVER EFFECTS */
+
+.world-card {
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* When the mouse moves over a card */
+.world-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #b5e878;
+    box-shadow: 0 12px 30px rgba(150, 220, 90, 0.25);
+}
+
+/* Explore World label */
+.world-card::after {
+    content: "EXPLORE WORLD →";
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #c5f58a;
+    margin-top: 12px;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: 0.3s ease;
+}
+
+.world-card:hover::after {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.world-card:hover {
+    transform: translateY(-7px);
+    border-color: #a6c77a;
+}
+
+.world-card h3 {
+    margin-bottom: 10px;
+}
+
+.world-card p {
+    color: #c2cebd;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 800px) {
+    .navbar {
+        padding: 15px 5%;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .world-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .world-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-footer {
+        display: none;
+    }
+}
+.world-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}

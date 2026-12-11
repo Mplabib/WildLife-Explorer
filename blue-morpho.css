@@ -1,0 +1,266 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071b0e, #123b20, #071b0e);
+    color: #f0f5ee;
+    line-height: 1.7;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background: rgba(5, 20, 10, 0.95);
+}
+
+.navbar h2 {
+    color: #8edb83;
+    letter-spacing: 2px;
+    font-size: 21px;
+}
+
+.navbar a {
+    color: #d7efd0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #8edb83;
+}
+
+.animal-hero {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding: 55px 8%;
+    background: linear-gradient(120deg, #153d22, #071b0e);
+}
+
+.animal-hero img {
+    width: 45%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    color: #a5e89a;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.scientific-name {
+    color: #b8d9ae;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    font-size: 16px;
+    color: #e0eadc;
+    margin-bottom: 22px;
+}
+
+.audio-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.audio-controls select,
+.audio-controls button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 7px;
+    background: #397d43;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.audio-controls button:hover {
+    background: #55a65f;
+    transform: translateY(-2px);
+}
+
+.animal-details-panel {
+    width: 88%;
+    max-width: 1250px;
+    margin: 45px auto;
+    padding: 35px;
+    background: rgba(10, 35, 18, 0.9);
+    border: 1px solid rgba(140, 205, 130, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.animal-details-panel > h2 {
+    text-align: center;
+    color: #a5e89a;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.animal-details-panel section {
+    margin-bottom: 35px;
+}
+
+.animal-details-panel section h3 {
+    color: #a5e89a;
+    font-size: 23px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #397d43;
+    padding-bottom: 8px;
+}
+
+.animal-details-panel section > p {
+    color: #e0eadc;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.info-card {
+    padding: 20px;
+    background: linear-gradient(145deg, #1b4a29, #102d1a);
+    border: 1px solid rgba(145, 210, 135, 0.2);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.info-card h4 {
+    color: #a5e89a;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.info-card p {
+    color: #e0eadc;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+    background: #245b32;
+}
+
+.life-cycle-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.life-stage {
+    background: linear-gradient(145deg, #1b4a29, #102d1a);
+    border: 1px solid rgba(145, 210, 135, 0.2);
+    border-radius: 12px;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.life-stage h4 {
+    color: #a5e89a;
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.life-stage p {
+    color: #e0eadc;
+    font-size: 14px;
+}
+
+.life-stage:hover {
+    transform: translateY(-7px);
+    background: #245b32;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+    border-top: 1px solid rgba(145, 210, 135, 0.2);
+    color: #a5c99e;
+}
+
+@media (max-width: 900px) {
+    .animal-hero {
+        flex-direction: column;
+    }
+
+    .animal-hero img {
+        width: 100%;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .life-cycle-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .animal-hero {
+        padding: 30px 6%;
+    }
+
+    .animal-hero img {
+        height: 250px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .animal-details-panel {
+        width: 94%;
+        padding: 20px;
+    }
+
+    .info-grid,
+    .life-cycle-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.life-stage img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+/* FOOTER */
+footer {
+    background: #080f09;
+    color: #d5e9c5;
+    text-align: center;
+    padding: 30px 15px;
+    margin: 45px 2% 5px;
+    font-size: 14px;
+    border-radius: 0;
+}
